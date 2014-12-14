@@ -19,6 +19,8 @@ Algorithm
 
 A website receives positive and negative scores that are summed to get a final score. The final score will always be clamped to the ``[0, 6]`` range.
 
+The total score starts at 4, not at 0.
+
 Positive factors
 ----------------
 
