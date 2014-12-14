@@ -26,7 +26,7 @@ Positive factors
 
 Total possible: 6
 
-- Password length ulimited: 1
+- Password length unlimited: 1
 - TLS forced: 1
 - Two factor authentication: 3
 - Password strength indicator: 1
@@ -34,7 +34,7 @@ Total possible: 6
 Negative factors
 ----------------
 
-Total possible: -12
+Total possible: -10
 
 - Password length <16: -1
 - Password length <10: -2
