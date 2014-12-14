@@ -1,5 +1,4 @@
-Scores
-======
+*Scores*
 
 - 0: katastrophal
 - 1: sehr schlecht
@@ -9,8 +8,7 @@ Scores
 - 5: gut
 - 6: hervorragend
 
-Colors
-======
+*Colors*
 
 - 0-3: rot
 - 4: gelb
