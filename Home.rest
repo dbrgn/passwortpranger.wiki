@@ -1,4 +1,5 @@
-# Scores
+Scores
+======
 
 :0: katastrophal
 :1: sehr schlecht
@@ -8,16 +9,34 @@
 :5: gut
 :6: hervorragend
 
-# Colors
+Colors
+======
 
 :0-3: rot
 :4: gelb
 :5-6: grün
 
-# Algorithm
+Algorithm
+=========
 
-A website receives positive and negative scores that are summed to get a final score. The final score will always be clamped to the [0, 6] range.
+A website receives positive and negative scores that are summed to get a final score. The final score will always be clamped to the ``[0, 6]`` range.
 
-## Positive factors:
+Positive factors
+----------------
 
-:foo: bar
+:Password length ulimited: 1
+:TLS forced: 1
+:Two factor authentication: 3
+:Password strength indicator: 1
+
+Negative factors
+----------------
+
+:Password length <16: -1
+:Password length <10: -2
+:Alphabet limited: -1
+:Plaintext PW in registration mail: -1
+:Plaintext new PW in recovery mail: -1
+:Plaintext current PW in recovery mail: -3
+:No TLS: -2
+:Partial TLS: -1
