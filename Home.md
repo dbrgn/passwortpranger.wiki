@@ -22,6 +22,8 @@ A website receives positive and negative scores that are summed to get a final s
 Positive factors
 ----------------
 
+Total possible: 6
+
 - Password length ulimited: 1
 - TLS forced: 1
 - Two factor authentication: 3
@@ -29,6 +31,8 @@ Positive factors
 
 Negative factors
 ----------------
+
+Total possible: -12
 
 - Password length <16: -1
 - Password length <10: -2
