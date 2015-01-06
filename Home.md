@@ -24,17 +24,17 @@ The total score starts at 4, not at 0.
 Positive factors
 ----------------
 
-Total possible: 6
-
+Total possible: 10 (Caps at 6)
+- Base Points: 4
 - Password length unlimited: 1
 - TLS forced: 1
 - Two factor authentication: 3
 - Password strength indicator: 1
 
-Negative factors
+Negative factors 
 ----------------
 
-Total possible: -10
+Total possible: -10 (Caps at 6)
 
 - Password length <16: -1
 - Password length <10: -2
